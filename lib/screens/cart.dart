@@ -5,6 +5,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:provider_shopper/models/cart.dart';
+import 'package:provider_shopper/screens/purchase_summary.dart';
 
 class MyCart extends StatelessWidget {
   const MyCart({super.key});
@@ -88,8 +89,10 @@ class _CartTotal extends StatelessWidget {
             const SizedBox(width: 24),
             FilledButton(
               onPressed: () {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(content: Text('Buying not supported yet.')),
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (context) => const PurchaseSummary(),
+                  ),
                 );
               },
               style: TextButton.styleFrom(foregroundColor: Colors.white),

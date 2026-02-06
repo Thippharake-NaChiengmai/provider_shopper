@@ -44,4 +44,9 @@ class CartModel extends ChangeNotifier {
     // you change the model.
     notifyListeners();
   }
+
+  void removeAll() {
+    _itemIds.clear();
+    notifyListeners();
+  }
 }

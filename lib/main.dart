@@ -85,6 +85,7 @@ class MyApp extends StatelessWidget {
         title: 'Provider Demo',
         theme: appTheme,
         routerConfig: router(),
+        debugShowCheckedModeBanner: false,
       ),
     );
   }
